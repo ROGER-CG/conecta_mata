@@ -1,0 +1,30 @@
+
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Criar Aviso - Conecta Mata</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><div class="brand"><a href="index.html"><img src="assets/img/logo.png" alt="Conecta Mata logo"></a><div class="slogan">Conectando pessoas, ideias e soluções locais</div></div></div></header>
+
+  <main>
+    <div class="container-center">
+      <div class="form-panel">
+        <h2>Criar Aviso</h2>
+        <form onsubmit="event.preventDefault(); alert('Aviso publicado (protótipo)');">
+          <div class="form-group"><label class="visually-hidden">Categoria</label><select class="form-control"><option>Geral</option><option>Serviço</option><option>Evento</option></select></div>
+          <div class="form-group"><label class="visually-hidden">Título</label><input class="form-control" type="text" required></div>
+          <div class="form-group"><label class="visually-hidden">Descrição</label><textarea class="form-control" rows="6" required></textarea></div>
+          <div style="display:grid;gap:10px"><button class="btn btn-primary" type="submit">Publicar</button><button type="reset" class="btn btn-accent">Cancelar</button></div>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container"><small>&copy; 2025 Conecta Mata - Todos os direitos reservados</small></div></footer>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

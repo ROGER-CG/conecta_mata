@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Conecta Mata - Início</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="logo-wrap">
+          <a href="index.html" aria-label="Ir para a página inicial"><img src="assets/img/logo.png" alt="Conecta Mata logo"></a>
+          <div class="slogan">Conectando pessoas, ideias e soluções locais</div>
+        </div>
+      </div>
+
+      <nav class="header-nav" role="navigation" aria-label="Menu principal">
+        <a class="btn btn-primary js-publish" href="login.html?from=publish">Publicar Aviso</a>
+        <a class="btn btn-accent" href="login.html">Entrar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container-center">
+      <div class="hero-card" role="region" aria-labelledby="hero-title">
+        <div class="hero-text">
+          <h1 id="hero-title">Bem-vindo ao Conecta Mata</h1>
+          <p>Um espaço digital para publicar avisos, encontrar serviços locais e promover ações comunitárias no bairro Mata do Jacinto.</p>
+
+          <!-- BUTTONS PADRONIZADOS -->
+          <div class="hero-actions">
+            <!-- uso das mesmas classes .btn para padronizar -->
+            <a class="btn btn-primary btn-lg js-publish" href="login.html?from=publish">Publicar Aviso</a>
+            <a class="btn btn-accent btn-lg" href="servicos.html">Ver Serviços</a>
+          </div>
+        </div>
+      </div>
+
+      <section class="features" aria-labelledby="features-title">
+        <!-- Cards clicáveis -->
+        <div class="feature" role="link" onclick="location.href='login.html'">
+          <h3>Avisos</h3>
+          <p>Compartilhe informações importantes com a comunidade.</p>
+        </div>
+
+        <div class="feature" role="link" onclick="location.href='servicos.html'">
+          <h3>Serviços</h3>
+          <p>Encontre profissionais e comércios locais.</p>
+        </div>
+
+        <div class="feature" role="link" onclick="location.href='login.html'">
+          <h3>Eventos</h3>
+          <p>Divulgue e participe de atividades no bairro.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="container"><small>&copy; 2025 Conecta Mata - Todos os direitos reservados</small></div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
