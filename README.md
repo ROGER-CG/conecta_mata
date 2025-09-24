@@ -1,5 +1,5 @@
 
-# Conecta Mata - Projeto Final (Ready)
+# Conecta Mata
 Files to upload to GitHub. Replace content on repository root.
 
 ## Included
