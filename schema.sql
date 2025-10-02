@@ -1,0 +1,47 @@
+CREATE TABLE Users (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Name VARCHAR(100) NOT NULL,
+    Email VARCHAR(100) NOT NULL UNIQUE,
+    PasswordHash VARCHAR(255),
+    CreatedAt DATETIME DEFAULT GETDATE()
+);
+
+CREATE TABLE Categories (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Name VARCHAR(50) NOT NULL UNIQUE,
+    Description VARCHAR(255)
+);
+
+CREATE TABLE Notices (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    UserId INT NOT NULL,
+    CategoryId INT,
+    Title VARCHAR(100) NOT NULL,
+    Body VARCHAR(MAX) NOT NULL,
+    CreatedAt DATETIME DEFAULT GETDATE(),
+    UpdatedAt DATETIME,
+    FOREIGN KEY (UserId) REFERENCES Users(Id),
+    FOREIGN KEY (CategoryId) REFERENCES Categories(Id)
+);
+
+CREATE TABLE Services (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    UserId INT NOT NULL,
+    CategoryId INT,
+    Name VARCHAR(100) NOT NULL,
+    Description VARCHAR(255),
+    Contact VARCHAR(50),
+    CreatedAt DATETIME DEFAULT GETDATE(),
+    FOREIGN KEY (UserId) REFERENCES Users(Id),
+    FOREIGN KEY (CategoryId) REFERENCES Categories(Id)
+);
+
+CREATE TABLE Comments (
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    NoticeId INT NOT NULL,
+    UserId INT NOT NULL,
+    Text VARCHAR(255) NOT NULL,
+    CreatedAt DATETIME DEFAULT GETDATE(),
+    FOREIGN KEY (NoticeId) REFERENCES Notices(Id),
+    FOREIGN KEY (UserId) REFERENCES Users(Id)
+);
